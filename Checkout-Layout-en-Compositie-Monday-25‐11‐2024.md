@@ -6,7 +6,7 @@ De 3 Gestalde wetten:
 
 Wat ik nog wil leren is:
 
-- Hoe je de verschillende Gestalde wetten toepast in de code
+- Hoe ik de verschillende Gestalde wetten toepas in de code
 - Hoe ik de verschillende Gestalde wetten kan toepassen op de komende pagina's ontwerp
 
 Compliment:
